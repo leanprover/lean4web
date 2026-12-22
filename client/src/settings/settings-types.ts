@@ -8,6 +8,8 @@ export interface Settings {
   showGoalNames: boolean
   /** Show expected type in Lean infoview box */
   showExpectedType: boolean
+  /** Highlight Lean syntax in Lean infoview box */
+  highlightSyntax: boolean
   /** Compress the `code=` in the URL into `codez=` using LZ-string */
   compress: boolean
   /** If present, show a ruler at the specified position */
@@ -41,6 +43,7 @@ export const defaultSettings: UserSettings = {
   acceptSuggestionOnEnter: false,
   showGoalNames: true,
   showExpectedType: false,
+  highlightSyntax: true,
   compress: true,
   mobile: 'auto',
   theme: isBrowserDefaultDark() ? 'Visual Studio Dark' : 'Visual Studio Light',
