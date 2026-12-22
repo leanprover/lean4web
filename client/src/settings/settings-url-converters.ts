@@ -20,6 +20,7 @@ export function decodeSettingsFromURL(
     ruler: parseNumber(searchParams, 'ruler'),
     showGoalNames: parseBooleanSearchParam(searchParams, 'showGoalNames'),
     showExpectedType: parseBooleanSearchParam(searchParams, 'showExpectedType'),
+    highlightSyntax: parseBooleanSearchParam(searchParams, 'highlightSyntax'),
     theme: decodeTheme(searchParams.get('theme') ?? undefined),
     wordWrap: parseBooleanSearchParam(searchParams, 'wordWrap'),
   }

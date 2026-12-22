@@ -38,6 +38,7 @@ The recognised settings are:
 - Boolean settings (`true` or `false`):
   - `acceptSuggestionOnEnter`: accept code editors suggestions on `Enter`. default: `false`
   - `compress`: compress code in URL. default: `true`
+  - `highlightSyntax`: highlight Lean syntax in goals and messages. default: `true`
   - `mobile`: display code editor and infoview in narrow, vertically stacked, mobile-friendly mode. default: not set, i.e. inferred
   - `showGoalNames`: show goal names in Lean infoview box. default: `true`
   - `showExpectedType`: expected type in Lean infoview opened by default. default: `false`

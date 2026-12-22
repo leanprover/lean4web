@@ -128,6 +128,18 @@ export function SettingsPopup({
           />
           <label htmlFor="showExpectedType">Show expected type</label>
         </div>
+        <div>
+          <Switch
+            id="highlightSyntax"
+            onChange={() => {
+              updateSetting('highlightSyntax', !newSettings.highlightSyntax)
+            }}
+            checked={newSettings.highlightSyntax}
+          />
+          <label htmlFor="highlightSyntax">
+            Highlight Lean syntax in goals and messages
+          </label>
+        </div>
 
         <h2>User settings</h2>
         <div>

@@ -237,6 +237,7 @@ export function App() {
         'lean4.infoview.showGoalNames': settings.showGoalNames,
         'lean4.infoview.emphasizeFirstGoal': true,
         'lean4.infoview.showExpectedType': settings.showExpectedType,
+        'lean4.infoview.highlightSyntax': settings.highlightSyntax,
         'lean4.infoview.showTooltipOnHover': false,
         'lean4.input.leader': settings.abbreviationCharacter,
       },
