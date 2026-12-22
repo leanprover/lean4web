@@ -1,0 +1,27 @@
+{
+  "name": "@leanweb/server",
+  "private": true,
+  "bin": {
+    "server": "index.mjs"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "cross-env NODE_ENV=development nodemon index.mjs",
+    "prod": "cross-env NODE_ENV=production nodemon index.mjs",
+    "build": "echo 'deprecated, use build:projects instead' && npm run build:projects",
+    "build:projects": "./build.sh"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "express": "^5.1.0",
+    "ip-anonymize": "^0.1.0",
+    "memfs": "^4.51.1",
+    "nocache": "^4.0.0",
+    "ws": "^8.18.3",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11"
+  }
+}
